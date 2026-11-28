@@ -1,5 +1,24 @@
 [
   {
+    "id": "fed1d158b36f8839",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "챗GPT 대화도 AI 학습에 쓰인다? 기록은 남기고 학습만 끄는 법, 임시 채팅·메모리 총정리 (무료 OK)",
+    "summary": "챗GPT에 업무 내용이나 개인적인 고민까지 털어놓는 분들이 많습니다. 그런데 개인 계정은 대화가 모델 학습에 쓰이는 설정이, 기본으로 켜져 있습니다. 이 글은 협찬 없이 OpenAI 공식 도움말을 바탕으로, 2026년 11월 28일 기준으로 정리했습니다. 그렇다면 기록은 그대로 두고 학습만 끌 수 있을까요? 1. 챗GPT",
+    "url": "https://blog.naver.com/ty_free/224496131547?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-11-28T10:07:37.000Z",
+    "detectedAt": "2026-11-28T17:34:00.901Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "possible-maker-content",
+      "score": 50
+    }
+  },
+  {
     "id": "77f08c447149154e",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -87,25 +106,6 @@
     "url": "https://blog.naver.com/ty_free/224471990070?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-11-10T09:58:15.000Z",
     "detectedAt": "2026-11-10T14:55:05.392Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
-    "id": "dca3bf4408245add",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "구글 설문지에 Gemini AI 추가! 설문 응답 자동 분석 방법과 무료·유료 조건",
-    "summary": "설문조사 응답이 수십 개씩 쌓이면 결과를 정리하는 데 시간이 꽤 걸립니다. 만족도는 높은데 재참여 의사는 낮다면, 그 이유를 어떻게 찾아야 할까요? 구글이 설문 응답을 AI로 분석하고 다음 행동까지 제안하는 새로운 기능을 공개했습니다. 2026년 11월 5일 발표된 Google Forms의 Gemini 기능을 중심으로 사",
-    "url": "https://blog.naver.com/ty_free/224469931576?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-09T00:31:32.000Z",
-    "detectedAt": "2026-11-09T06:34:00.438Z",
     "manual": false,
     "editorial": {
       "decision": "review",

@@ -1,5 +1,43 @@
 [
   {
+    "id": "9b44d73f7c88da9f",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“21년 만에 4:3 졸업?” 서든어택 16:9 해상도 패치 전후 비교, 시야거리·감도·이벤트 총정리",
+    "summary": "서든어택이 드디어 16:9 해상도를 정식으로 지원하기 시작했어요. 11월 27일 '태디의 개선 패치 7탄'으로 최대 QHD까지 열렸죠. 2005년 서비스 시작 이후 21년 만의 화면비 변화예요. 근데 막상 바꿔 보면 화면이 넓어진 대신, 에임이 작아 보이고 감도가 어색하다는 말이 꽤 나와요. 저는 직접 캡처 대신 넥슨 공",
+    "url": "https://blog.naver.com/abb7664/224496133622?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-11-28T10:10:25.000Z",
+    "detectedAt": "2026-11-28T17:34:01.848Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "fed1d158b36f8839",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "챗GPT 대화도 AI 학습에 쓰인다? 기록은 남기고 학습만 끄는 법, 임시 채팅·메모리 총정리 (무료 OK)",
+    "summary": "챗GPT에 업무 내용이나 개인적인 고민까지 털어놓는 분들이 많습니다. 그런데 개인 계정은 대화가 모델 학습에 쓰이는 설정이, 기본으로 켜져 있습니다. 이 글은 협찬 없이 OpenAI 공식 도움말을 바탕으로, 2026년 11월 28일 기준으로 정리했습니다. 그렇다면 기록은 그대로 두고 학습만 끌 수 있을까요? 1. 챗GPT",
+    "url": "https://blog.naver.com/ty_free/224496131547?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-11-28T10:07:37.000Z",
+    "detectedAt": "2026-11-28T17:34:00.901Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "possible-maker-content",
+      "score": 50
+    }
+  },
+  {
     "id": "77f08c447149154e",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -415,44 +453,6 @@
       "decision": "include",
       "reason": "maker-content",
       "score": 80
-    }
-  },
-  {
-    "id": "e449482b7b044c9f",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "워프레임 개발사의 신작 소울프레임, 이제 누구나 무료 플레이? 설치 방법부터 알파 테스트까지",
-    "summary": "워프레임 개발사가 만든 신작 판타지 게임을 이제 초대장 없이 무료로 즐길 수 있습니다. 바로 소울프레임(Soulframe) 이야기인데요. 11월 6일 공개 테스트가 시작되면서 누구나 PC에서 직접 체험할 수 있게 됐습니다. 그런데 공식 한국어 홈페이지에는 여전히 초대장을 기다리라는 문구가 남아 있어 헷갈릴 수 있습니다. ",
-    "url": "https://blog.naver.com/abb7664/224470124207?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-09T02:58:04.000Z",
-    "detectedAt": "2026-11-09T06:34:01.361Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "dca3bf4408245add",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "구글 설문지에 Gemini AI 추가! 설문 응답 자동 분석 방법과 무료·유료 조건",
-    "summary": "설문조사 응답이 수십 개씩 쌓이면 결과를 정리하는 데 시간이 꽤 걸립니다. 만족도는 높은데 재참여 의사는 낮다면, 그 이유를 어떻게 찾아야 할까요? 구글이 설문 응답을 AI로 분석하고 다음 행동까지 제안하는 새로운 기능을 공개했습니다. 2026년 11월 5일 발표된 Google Forms의 Gemini 기능을 중심으로 사",
-    "url": "https://blog.naver.com/ty_free/224469931576?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-09T00:31:32.000Z",
-    "detectedAt": "2026-11-09T06:34:00.438Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
     }
   },
   {

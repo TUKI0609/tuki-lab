@@ -1,5 +1,24 @@
 [
   {
+    "id": "c91e2eeda356eb3e",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“캐릭터 뽑기 없다면서 호루라기는 뭐야?” 쁘띠플래닛 12월 4일 출시 총정리, 사전예약 마감·쿠폰·사양·과금",
+    "summary": "호요버스 신작 쁘띠플래닛이 이번 주 금요일, 12월 4일에 나와요. 원신 만든 회사의 첫 생활 시뮬이라 관심이 꽤 뜨겁더라고요. 그런데 출시 전에 놓치기 쉬운 게 두 가지 있어요. 하나는 내일 밤에 끝나는 사전 이벤트, 하나는 \"뽑기 없다\"는 말의 진짜 뜻이에요. 저는 아직 직접 플레이해 본 건 아니라서, 공식 안내 기준",
+    "url": "https://blog.naver.com/abb7664/224496995332?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-11-29T06:51:37.000Z",
+    "detectedAt": "2026-11-29T07:29:47.411Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "9b44d73f7c88da9f",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -410,25 +429,6 @@
     "url": "https://blog.naver.com/abb7664/224471915328?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-11-10T08:47:55.000Z",
     "detectedAt": "2026-11-10T14:55:06.576Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "5a6798b8148ea14e",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "뱀파이어 서바이버즈 개발사도 참여했다? 워해머 서바이버즈 11월 10일 출시, 무료 데모·한국어 총정리",
-    "summary": "뱀파이어 서바이버즈를 재미있게 즐겼다면 이번 신작을 눈여겨볼 만합니다. 워해머 세계관을 활용한 생존 액션 게임 '워해머 서바이버즈(Warhammer Survivors)'가 11월 10일 출시를 앞두고 있기 때문인데요. 특히 뱀파이어 서바이버즈의 개발사 poncle이 협력에 참여했고, 40명이 넘는 캐릭터와 75종 이상의 ",
-    "url": "https://blog.naver.com/abb7664/224470482203?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-09T07:35:40.000Z",
-    "detectedAt": "2026-11-09T19:50:12.919Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

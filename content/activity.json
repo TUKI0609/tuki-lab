@@ -1,5 +1,24 @@
 [
   {
+    "id": "c92b38833c86fa41",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "제미나이로 3초 움짤 직접 만든다? Gemini Omni 1.2 Flash GIF 만들기 무료 사용법, 한국 조건 총정리",
+    "summary": "카톡이나 메신저에서 딱 맞는 움짤을 찾다가, 결국 못 찾고 포기한 적 있으실 겁니다. 그런데 이제는 찾는 대신, 제미나이에게 말로 설명해서 직접 만들 수 있게 됐습니다. 이 글은 협찬 없이 구글 공식 도움말과 발표를 바탕으로, 2026년 12월 1일 기준으로 정리했습니다. 한국에서도 무료로 되는지, 어떻게 만드는지, 만든",
+    "url": "https://blog.naver.com/ty_free/224500514956?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-01T16:01:43.000Z",
+    "detectedAt": "2026-12-02T02:35:04.981Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "b15bb216e918de1e",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

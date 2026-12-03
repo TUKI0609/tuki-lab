@@ -1,5 +1,24 @@
 [
   {
+    "id": "46506de532c41674",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "애플워치에 말하면 Claude가 대답할까? Claude for Apple Watch(watchOS 26) 무료 사용법, 한국 사용 가능 여부 총정리",
+    "summary": "운전 중이거나 장을 보다가, 휴대폰을 꺼내기 애매해서 질문을 미룬 적 있으실 겁니다. 그런데 이제는 휴대폰 대신, 손목에 찬 애플워치에 대고 Claude와 말로 대화할 수 있게 됐습니다. 이 글은 협찬 없이 Anthropic 공식 도움말과 릴리스 노트를 바탕으로, 2026년 12월 2일 기준으로 정리했습니다. 무료로 되는",
+    "url": "https://blog.naver.com/ty_free/224501369940?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-02T07:00:18.000Z",
+    "detectedAt": "2026-12-03T02:21:19.073Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "source-default:review",
+      "score": 30
+    }
+  },
+  {
     "id": "3a085669705a4a1e",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

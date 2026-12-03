@@ -1,5 +1,43 @@
 [
   {
+    "id": "46506de532c41674",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "애플워치에 말하면 Claude가 대답할까? Claude for Apple Watch(watchOS 26) 무료 사용법, 한국 사용 가능 여부 총정리",
+    "summary": "운전 중이거나 장을 보다가, 휴대폰을 꺼내기 애매해서 질문을 미룬 적 있으실 겁니다. 그런데 이제는 휴대폰 대신, 손목에 찬 애플워치에 대고 Claude와 말로 대화할 수 있게 됐습니다. 이 글은 협찬 없이 Anthropic 공식 도움말과 릴리스 노트를 바탕으로, 2026년 12월 2일 기준으로 정리했습니다. 무료로 되는",
+    "url": "https://blog.naver.com/ty_free/224501369940?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-02T07:00:18.000Z",
+    "detectedAt": "2026-12-03T02:21:19.073Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "source-default:review",
+      "score": 30
+    }
+  },
+  {
+    "id": "6f551347ce52913a",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“이거 넥슨 게임 맞아?” 일랜시아 모바일 출시 총정리, 사전예약 보상 4종·쿠폰·PC 런처·스팀판 차이·과금 공략",
+    "summary": "어제(12월 1일) 오전 11시, 일랜시아 모바일이 정식 출시됐어요. 네이버 자동완성에도 서버, 직업, pc 같은 검색어가 줄줄이 떠 있더라고요. 그런데 공식 홈페이지 맨 아래를 보면, 넥슨 IP를 활용한 2차 창작물이라고 적혀 있어요. 저는 직접 플레이 화면을 캡처한 건 아니고, 공식 홈페이지, 앱 장터, 게임듀오 보도",
+    "url": "https://blog.naver.com/abb7664/224501367154?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-02T06:58:23.000Z",
+    "detectedAt": "2026-12-03T02:21:20.346Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "c92b38833c86fa41",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -410,44 +448,6 @@
     "url": "https://blog.naver.com/ty_free/224474971415?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-11-12T15:00:16.000Z",
     "detectedAt": "2026-11-12T19:55:33.791Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
-    "id": "5405196b0746e8a5",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "마블 라이벌즈 시즌11 나이트크롤러 등장! 출시 시간부터 순간이동 능력까지 총정리",
-    "summary": "순간이동으로 아군을 구하고, 적진 한가운데서 전투의 흐름까지 바꾸는 영웅이 등장합니다. 마블 라이벌즈 시즌11 '둠스데이(Doomsday)'의 새로운 영웅은 엑스맨의 나이트크롤러인데요. 단순히 빠르게 이동하는 캐릭터가 아니라 아군을 지원하고 위험한 상황에서 탈출시키는 전략가로 합류합니다. 한국 시간 기준 출시 일정과 공개",
-    "url": "https://blog.naver.com/abb7664/224474939581?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-12T14:31:35.000Z",
-    "detectedAt": "2026-11-12T19:55:34.731Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "a1cae15a9916c511",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT에도 우리 가게 등록한다? 새로 나온 사업자 기능과 한국 사용 조건",
-    "summary": "요즘 맛집이나 제품을 찾을 때 검색창 대신 챗GPT에 질문하는 사람들이 있습니다. 그런데 이제는 가게를 운영하는 사장님도 챗GPT에서 자기 업체 정보를 직접 관리할 수 있는 길이 열렸습니다. 2026년 11월 10일, OpenAI가 'Businesses in ChatGPT'라는 새로운 기능을 발표했기 때문인데요. 우리 가",
-    "url": "https://blog.naver.com/ty_free/224473421948?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-11T12:03:00.000Z",
-    "detectedAt": "2026-11-11T17:09:29.803Z",
     "manual": false,
     "editorial": {
       "decision": "include",

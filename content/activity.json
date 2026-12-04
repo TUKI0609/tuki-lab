@@ -76,25 +76,6 @@
     }
   },
   {
-    "id": "103fff839c8e9963",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "제미나이, 매번 설명 안 해도 된다? 구글 AI 스킬 사용법과 무료 조건",
-    "summary": "AI에게 보고서를 작성해 달라고 할 때마다 같은 설명을 반복한 적 있으신가요? 문체는 어떻게 할지, 표는 어떤 순서로 만들지, 마지막에는 무엇을 확인해야 할지 매번 입력하는 일이 생각보다 번거롭습니다. 그런데 구글이 이런 반복 작업을 줄일 수 있는 새로운 AI 기능을 본격적으로 확대하고 있습니다. 바로 Google Wor",
-    "url": "https://blog.naver.com/ty_free/224474971415?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-12T15:00:16.000Z",
-    "detectedAt": "2026-11-12T19:55:33.791Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
     "id": "a0491d60ef6a6e52",
     "source": "youtube",
     "sourceLabel": "YouTube",

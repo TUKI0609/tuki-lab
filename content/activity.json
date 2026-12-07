@@ -57,25 +57,6 @@
     }
   },
   {
-    "id": "37c9da1f92f894ad",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT가 대신 결제한다? 새로 나온 AI 지갑, 한국에서도 쓸 수 있을까",
-    "summary": "챗GPT에게 상품을 추천받는 일은 이제 익숙합니다. 그런데 앞으로는 추천받은 상품을 AI가 직접 구매하는 모습도 볼 수 있을 것 같습니다. 2026년 11월 13일, OpenAI가 새로운 결제 기능인 ChatGPT Wallet을 공식 발표했습니다. 사용자가 구매를 승인하면 AI 에이전트가 실제 결제 절차까지 진행할 수 있",
-    "url": "https://blog.naver.com/ty_free/224478004801?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-15T08:14:09.000Z",
-    "detectedAt": "2026-11-15T16:22:42.502Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
     "id": "a0491d60ef6a6e52",
     "source": "youtube",
     "sourceLabel": "YouTube",

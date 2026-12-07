@@ -1,5 +1,43 @@
 [
   {
+    "id": "331ce30fd515d068",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“쇼케이스 끝나면 바로 업데이트?” 12월 둘째 주 게임 업데이트 총정리, 로아 신들의 전쟁·메이플 셀렉션·마비노기 모바일 시즌3·롤 26.24 일정",
+    "summary": "이번 주는 겨울 쇼케이스가 줄줄이 열리는 주예요. 로스트아크, 메이플스토리, 마비노기 모바일이 한꺼번에 움직여요. 그런데 첫 마감은 쇼케이스가 아니라 오늘 밤 23시 59분이에요. 쇼케이스 날과 업데이트 날을 같은 날로 아는 분도 많고요. 저는 현장에 가는 게 아니라, 공식 공지와 이벤트 페이지를 기준으로 정리했어요. 공",
+    "url": "https://blog.naver.com/abb7664/224507674932?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-07T11:45:56.000Z",
+    "detectedAt": "2026-12-07T22:53:39.680Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "23d6ac13c02b6685",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "구글 포토 동영상 메이커 12월 업데이트 사용법 총정리, 사진만 고르면 음악 박자에 맞춰 편집? (무료·한국 OK)",
+    "summary": "연말이 되면 휴대폰 앨범에 쌓인 영상을 한 편으로 묶고 싶어집니다. 그런데 편집 앱을 깔고, 컷을 자르고, 음악 박자에 맞추다 보면 금방 지칩니다. 구글 포토가 12월 업데이트로 이 과정을 거의 자동으로 바꿨습니다. 돈을 내야 하는 기능일까요, 한국에서도 바로 쓸 수 있을까요? 1. 12월 업데이트, 무엇이 달라졌나 구글",
+    "url": "https://blog.naver.com/ty_free/224507672607?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-07T11:43:46.000Z",
+    "detectedAt": "2026-12-07T22:53:38.527Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "source-default:review",
+      "score": 30
+    }
+  },
+  {
     "id": "9a405f225bd74a79",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -415,44 +453,6 @@
       "decision": "review",
       "reason": "source-default:review",
       "score": 30
-    }
-  },
-  {
-    "id": "a2925be4cc23edc4",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "이환 픽셀 대방출 시작! 본성 픽셀 2배 보상, 하루 120 한도와 파밍 방법 총정리",
-    "summary": "이환 1.5 버전에서 성장 재화를 모으고 있다면 이번 주는 본성 픽셀 사용처를 확인할 때입니다. 11월 16일부터 픽셀 대방출 이벤트가 시작되면서 지정 콘텐츠의 보상이 2배로 늘어납니다. 하루 적용 한도는 120이며, 사용하지 않은 한도는 누적될 수 있습니다. 어떤 콘텐츠가 대상이고 어떻게 활용하면 좋은지 공식 공지를 기",
-    "url": "https://blog.naver.com/abb7664/224478861848?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-16T02:18:44.000Z",
-    "detectedAt": "2026-11-16T06:32:31.321Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "37c9da1f92f894ad",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT가 대신 결제한다? 새로 나온 AI 지갑, 한국에서도 쓸 수 있을까",
-    "summary": "챗GPT에게 상품을 추천받는 일은 이제 익숙합니다. 그런데 앞으로는 추천받은 상품을 AI가 직접 구매하는 모습도 볼 수 있을 것 같습니다. 2026년 11월 13일, OpenAI가 새로운 결제 기능인 ChatGPT Wallet을 공식 발표했습니다. 사용자가 구매를 승인하면 AI 에이전트가 실제 결제 절차까지 진행할 수 있",
-    "url": "https://blog.naver.com/ty_free/224478004801?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-15T08:14:09.000Z",
-    "detectedAt": "2026-11-15T16:22:42.502Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
     }
   },
   {

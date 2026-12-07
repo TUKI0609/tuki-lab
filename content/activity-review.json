@@ -1,5 +1,24 @@
 [
   {
+    "id": "23d6ac13c02b6685",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "구글 포토 동영상 메이커 12월 업데이트 사용법 총정리, 사진만 고르면 음악 박자에 맞춰 편집? (무료·한국 OK)",
+    "summary": "연말이 되면 휴대폰 앨범에 쌓인 영상을 한 편으로 묶고 싶어집니다. 그런데 편집 앱을 깔고, 컷을 자르고, 음악 박자에 맞추다 보면 금방 지칩니다. 구글 포토가 12월 업데이트로 이 과정을 거의 자동으로 바꿨습니다. 돈을 내야 하는 기능일까요, 한국에서도 바로 쓸 수 있을까요? 1. 12월 업데이트, 무엇이 달라졌나 구글",
+    "url": "https://blog.naver.com/ty_free/224507672607?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-07T11:43:46.000Z",
+    "detectedAt": "2026-12-07T22:53:38.527Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "source-default:review",
+      "score": 30
+    }
+  },
+  {
     "id": "9a405f225bd74a79",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

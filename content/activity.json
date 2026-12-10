@@ -1,5 +1,24 @@
 [
   {
+    "id": "89f7835f1d386c4b",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "배경 없는 스티커가 프롬프트 한 줄로? 나노 바나나 3 투명 배경 PNG 만들기 4단계 사용법 총정리 (무료·한국 OK)",
+    "summary": "지난 글에서 나노 바나나 3의 새 기능을 정리했습니다. 그중 바로 써먹기 좋은 기능은 투명 배경입니다. 예전 이미지 AI는 투명 배경을 부탁해도, 회색 체크무늬를 그림처럼 그려 넣는 경우가 많았습니다. 이 글은 구글 공식 발표와 사용 가이드를 바탕으로 정리한 따라 하기 글입니다. 그럼 무료 계정으로도 배경 없는 스티커를 ",
+    "url": "https://blog.naver.com/ty_free/224511892597?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-10T17:51:14.000Z",
+    "detectedAt": "2026-12-10T18:15:07.538Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "430379ab1fa78b77",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -49,25 +68,6 @@
     "url": "https://blog.naver.com/ty_free/224483701096?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-11-19T09:06:06.000Z",
     "detectedAt": "2026-11-19T11:42:12.151Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
-    "id": "1d93263d440d2406",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "나노 바나나 2.1 등장! AI 이미지 수정·글자 표현 개선, 무료로 쓸 수 있을까?",
-    "summary": "AI로 이미지를 만들다 보면 답답한 순간이 있습니다. 배경 색상 하나만 바꿔 달라고 했는데 캐릭터 얼굴까지 달라지거나, 이미지 안에 넣은 한글이 이상하게 표현되는 경우입니다. 그런데 구글이 이런 문제를 개선하는 새로운 이미지 모델 업데이트를 발표했습니다. 2026년 11월 16일, Google Pics에 Nano Bana",
-    "url": "https://blog.naver.com/ty_free/224480902829?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-17T09:59:18.000Z",
-    "detectedAt": "2026-11-17T16:02:02.357Z",
     "manual": false,
     "editorial": {
       "decision": "include",

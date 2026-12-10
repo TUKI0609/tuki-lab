@@ -1,5 +1,43 @@
 [
   {
+    "id": "430379ab1fa78b77",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "사진 속 물건 하나만 콕 집어 고친다? 나노 바나나 3 사용법 총정리, 무료 4장·투명 배경·한국 사용 조건",
+    "summary": "AI로 이미지를 만들다 보면 이런 순간이 꼭 옵니다. 컵 색깔 하나만 바꾸고 싶었는데, 다시 뽑으니 배경과 사람까지 전부 달라져 있습니다. 12월 8일, 구글이 이 문제를 겨냥한 나노 바나나 3를 공개했습니다. 다만 기능마다 쓸 수 있는 곳과 요금제가 조금씩 다릅니다. 이 글은 구글 공식 블로그 발표 기준으로 정리했고, ",
+    "url": "https://blog.naver.com/ty_free/224510504435?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-09T14:46:45.000Z",
+    "detectedAt": "2026-12-10T03:04:31.086Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "74f8e7f31aef6498",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“쿠폰에 적힌 횟수, 믿으면 손해?” 블루아카이브 맘스터치 4차 콜라보 쿠폰 총정리, 가격·사용 횟수·아이폰 입력법·12월 13일 마감",
+    "summary": "블루아카이브 맘스터치 콜라보가 올해도 돌아왔어요. 벌써 네 번째인데, 이번엔 게헨나 선도부 4명이 산타 옷을 입고 나왔어요. 그런데 시작 다음 날 공지가 한 번 고쳐졌어요. 피자 세트 쿠폰의 사용 횟수가 잘못 인쇄됐다는 내용이에요. 저는 직접 세트를 사 본 게 아니라서, 오늘은 공식 이벤트 페이지와 공지 기준으로만 정리할",
+    "url": "https://blog.naver.com/abb7664/224510501358?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-09T14:43:24.000Z",
+    "detectedAt": "2026-12-10T03:04:32.104Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "331ce30fd515d068",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -415,44 +453,6 @@
       "decision": "include",
       "reason": "maker-content",
       "score": 80
-    }
-  },
-  {
-    "id": "7b98c7c3769c1777",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "몬스터 헌터 나우 강화 러쉬 시작! 표류석 확정 획득부터 소재 2배·진오우거 준비까지",
-    "summary": "몬스터 헌터 나우에서 장비를 강화할 계획이라면 이번 주 이벤트를 확인할 필요가 있습니다. 11월 16일부터 강화 러쉬 퀘스트가 시작되면서 특정 몬스터의 출현이 활발해지고 소재 보수도 증가했습니다. 특히 대형 몬스터 토벌 시 표류석을 확정 획득할 수 있는 특별 보너스가 적용됩니다. 어떤 몬스터를 사냥하고 무엇부터 준비해야 ",
-    "url": "https://blog.naver.com/abb7664/224480825562?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-17T08:49:23.000Z",
-    "detectedAt": "2026-11-17T16:02:03.545Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "f60b686bb6cf37d4",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "전 세계 34시간 먹통? 아웃룩·팀즈·코파일럿 장애 원인과 대처법",
-    "summary": "어느 날 갑자기 회사 이메일이 열리지 않는다면 어떨까요? 회의 일정도 확인할 수 없고, 업무용 메신저까지 제대로 작동하지 않는다면 하루 업무가 상당히 혼란스러워질 겁니다. 그런데 이런 일이 실제로 발생했습니다. 2026년 11월 12일부터 마이크로소프트의 주요 클라우드 서비스에서 대규모 장애가 발생했고, 전 세계 기업과 ",
-    "url": "https://blog.naver.com/ty_free/224478900636?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-16T02:44:21.000Z",
-    "detectedAt": "2026-11-16T06:32:30.018Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "source-default:review",
-      "score": 30
     }
   },
   {

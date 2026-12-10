@@ -1,5 +1,24 @@
 [
   {
+    "id": "430379ab1fa78b77",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "사진 속 물건 하나만 콕 집어 고친다? 나노 바나나 3 사용법 총정리, 무료 4장·투명 배경·한국 사용 조건",
+    "summary": "AI로 이미지를 만들다 보면 이런 순간이 꼭 옵니다. 컵 색깔 하나만 바꾸고 싶었는데, 다시 뽑으니 배경과 사람까지 전부 달라져 있습니다. 12월 8일, 구글이 이 문제를 겨냥한 나노 바나나 3를 공개했습니다. 다만 기능마다 쓸 수 있는 곳과 요금제가 조금씩 다릅니다. 이 글은 구글 공식 블로그 발표 기준으로 정리했고, ",
+    "url": "https://blog.naver.com/ty_free/224510504435?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-09T14:46:45.000Z",
+    "detectedAt": "2026-12-10T03:04:31.086Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "c92b38833c86fa41",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

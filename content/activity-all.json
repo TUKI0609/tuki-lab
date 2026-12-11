@@ -1,5 +1,43 @@
 [
   {
+    "id": "06d560ad94609753",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "AI가 지어낸 답 93% 줄었다? 제미나이 노트북 Gemini 4 업그레이드 사용법 총정리, 웹 검색 끄기는 무료 (한국 OK)",
+    "summary": "자료를 넣고 물어봤는데, AI가 그럴듯하게 지어낸 답을 줄 때가 있습니다. 제미나이 노트북도 그 점이 늘 불안한 부분이었습니다. 그런데 12월 9일 구글이 Gemini 4를 넣으면서, 지어낸 답이 93% 줄었다고 발표했습니다. 다만 이 숫자는 구글 자체 테스트 결과이고, 업그레이드 전부가 무료는 아닙니다. 그럼 무료 계정",
+    "url": "https://blog.naver.com/ty_free/224512691936?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-11T08:46:48.000Z",
+    "detectedAt": "2026-12-11T09:16:37.620Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "possible-maker-content",
+      "score": 50
+    }
+  },
+  {
+    "id": "dd6112321f62912f",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“GTA6가 당연히 GOTY?” 더 게임 어워드 2026 총정리, 한국 시간·GOTY 후보 6개·투표 방식·쵸비·붉은사막 관전 공략",
+    "summary": "오늘 오전 9시 30분, 더 게임 어워드 2026이 시작됐어요. GTA6가 후보 9개로 제일 앞서 있어서 다들 GOTY는 정해졌다고 해요. 그런데 공식 규칙을 보면 생각보다 변수가 있어요. 팬 투표는 10%뿐이고, 나머지 90%는 심사단이 정해요. 저는 이 글을 시상식 도중에 쓰고 있어요. 그래서 최종 수상 결과는 [확인",
+    "url": "https://blog.naver.com/abb7664/224512689090?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-11T08:44:18.000Z",
+    "detectedAt": "2026-12-11T09:16:38.605Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "6e079d0606046bae",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -415,44 +453,6 @@
       "decision": "include",
       "reason": "maker-content",
       "score": 80
-    }
-  },
-  {
-    "id": "fb1abf501d4705f5",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "검은사막 아그리스의 열기 2배 충전 시작! 매일 4만 포인트, 사냥 전에 꼭 확인하세요",
-    "summary": "검은사막에서 사냥을 자주 하는 모험가라면 이번 11월 이벤트를 놓치기 아깝습니다. 아그리스의 열기 일일 회복량에 2만 포인트가 추가되는 특별 부스트가 시작됐기 때문인데요. 모험일지를 모두 완료한 기준으로는 매일 최대 4만 포인트까지 회복할 수 있습니다. 그렇다면 누구나 4만 포인트를 받는 걸까요? 이벤트 기간과 실제 활용",
-    "url": "https://blog.naver.com/abb7664/224483570118?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-19T07:23:05.000Z",
-    "detectedAt": "2026-11-19T11:42:13.157Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "cae450d32fa8c61c",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "제미나이가 대신 일한다? 한국도 무료 풀렸다, 사용법과 주의사항 총정리",
-    "summary": "AI에게 질문하고 답변을 받는 시대에서, 이제는 AI에게 일을 맡기는 시대로 넘어가고 있습니다. 구글이 2026년 11월 17일 새로운 Gemini Tasks 기능을 발표했는데요. 놀라운 점은 한국도 무료 제공 대상 국가에 포함됐다는 사실입니다. 단순히 문서를 요약하는 수준이 아니라 여러 단계의 작업을 수행하고, 일정과 ",
-    "url": "https://blog.naver.com/ty_free/224482212118?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-18T07:59:11.000Z",
-    "detectedAt": "2026-11-18T11:45:12.599Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
     }
   },
   {

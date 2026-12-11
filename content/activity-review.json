@@ -1,5 +1,24 @@
 [
   {
+    "id": "06d560ad94609753",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "AI가 지어낸 답 93% 줄었다? 제미나이 노트북 Gemini 4 업그레이드 사용법 총정리, 웹 검색 끄기는 무료 (한국 OK)",
+    "summary": "자료를 넣고 물어봤는데, AI가 그럴듯하게 지어낸 답을 줄 때가 있습니다. 제미나이 노트북도 그 점이 늘 불안한 부분이었습니다. 그런데 12월 9일 구글이 Gemini 4를 넣으면서, 지어낸 답이 93% 줄었다고 발표했습니다. 다만 이 숫자는 구글 자체 테스트 결과이고, 업그레이드 전부가 무료는 아닙니다. 그럼 무료 계정",
+    "url": "https://blog.naver.com/ty_free/224512691936?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-11T08:46:48.000Z",
+    "detectedAt": "2026-12-11T09:16:37.620Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "possible-maker-content",
+      "score": 50
+    }
+  },
+  {
     "id": "23d6ac13c02b6685",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -125,25 +144,6 @@
     "url": "https://blog.naver.com/ty_free/224491635042?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-11-25T06:59:28.000Z",
     "detectedAt": "2026-11-25T08:37:06.669Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
-    "id": "cae450d32fa8c61c",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "제미나이가 대신 일한다? 한국도 무료 풀렸다, 사용법과 주의사항 총정리",
-    "summary": "AI에게 질문하고 답변을 받는 시대에서, 이제는 AI에게 일을 맡기는 시대로 넘어가고 있습니다. 구글이 2026년 11월 17일 새로운 Gemini Tasks 기능을 발표했는데요. 놀라운 점은 한국도 무료 제공 대상 국가에 포함됐다는 사실입니다. 단순히 문서를 요약하는 수준이 아니라 여러 단계의 작업을 수행하고, 일정과 ",
-    "url": "https://blog.naver.com/ty_free/224482212118?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-18T07:59:11.000Z",
-    "detectedAt": "2026-11-18T11:45:12.599Z",
     "manual": false,
     "editorial": {
       "decision": "review",

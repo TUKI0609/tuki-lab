@@ -1,5 +1,81 @@
 [
   {
+    "id": "da09fb7647774693",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "마비노기 모바일 시즌3 사전등록, 12월 16일 23:59 마감 전에 두 곳 다 하세요",
+    "summary": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 마감은 12월 16일 23:59 KST입니다. (이미지 출처: 넥슨·카카오게임 공식 페이지) 마비노기 모바일 시즌3 ‘용의 피’ 사전등록은 2026년 12월 16일(수) 오후 11시 59분(KST)에 마감됩니다. 공식 홈페이지와 카카오게임 두 곳에서 각각 신청해야 선물 상자와 ",
+    "url": "https://blog.naver.com/abb7664/224517183963?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-15T07:13:35.000Z",
+    "detectedAt": "2026-12-15T15:26:25.995Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "a6c3873803cd7d7c",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "AI 릴스 만들기, 무음 샘플에 나레이션·자막 붙여 28.9초로 만든 실험 기록",
+    "summary": "2026년 12월 15일, 소리 없는 12초 샘플을 나레이션·BGM·자막이 있는 28.9초 세로 릴스로 바꿔 쓰레드와 인스타그램 @seoi_finds에 올렸습니다. 조회수 같은 결과는 아직 확인 전이라, 이 글은 성과 자랑이 아니라 과정 기록입니다. 근거는 제가 직접 만든 영상 파일 두 개와 실제 게시 기록입니다. ■ 목",
+    "url": "https://blog.naver.com/ty_free/224517169823?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-15T07:04:13.000Z",
+    "detectedAt": "2026-12-15T15:26:24.833Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "a5f6db988d3cd437",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "아침마다 할 일을 먼저 챙겨준다? 제미나이 에이전트(Agent 탭) 무료 사용법 총정리, 한국 포함 4개국·전화 걸기는 아직 X",
+    "summary": "구글이 12월 14일, 제미나이 앱에 새 Agent 탭을 열었습니다. 메일·일정·웹 검색 심부름을 대화 하나에서 맡기는 기능입니다. 처음 공개된 나라는 미국, 캐나다, 호주, 그리고 한국 4개국입니다. 다만 전화 걸기와 구글 페이 결제는 한국에서 아직 안 됩니다. 이 글은 구글 공식 블로그 발표와 해외 IT 매체 보도를 ",
+    "url": "https://blog.naver.com/ty_free/224517095061?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-15T06:11:16.000Z",
+    "detectedAt": "2026-12-15T15:26:24.833Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "source-default:review",
+      "score": 30
+    }
+  },
+  {
+    "id": "19e435b4bd541ab3",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "“무료 전환이면 진짜 0원?” 패스 오브 엑자일2 정식 출시 입문 공략, 사양·용량 155GB·클래스 10개·얼리 캐릭터·유배자의 모험 총정리",
+    "summary": "패스 오브 엑자일2가 12일 새벽 4시에 정식 출시되면서 무료로 바뀌었어요. 스팀 동시 접속자는 68만 2,105명까지 올랐고, 얼리 액세스 첫날 기록(약 58만 명)도 넘겼어요. 근데 '공짜'라는 말만 보고 바로 설치하면, 용량 155GB에서 한 번 멈칫하게 돼요. 저는 인게임 캡처 없이 공식 FAQ, 스팀 페이지, 카",
+    "url": "https://blog.naver.com/abb7664/224517091950?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-15T06:09:09.000Z",
+    "detectedAt": "2026-12-15T15:26:25.995Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "06d560ad94609753",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -377,82 +453,6 @@
       "decision": "review",
       "reason": "possible-maker-content",
       "score": 50
-    }
-  },
-  {
-    "id": "76495f9f1dcfcc5b",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“사전등록 안 했는데 보상이 왔다?” 템빨 오버기어드 출시 첫날 우편함 12월 2일 마감, 선점·출석부·과금 총정리",
-    "summary": "템빨: 오버기어드가 오늘 0시에 정식 오픈했어요. 사전등록 보상도 벌써 우편함에 들어와 있고요. 근데 공지를 읽다 보니 반전이 두 개 있더라고요. 사전등록을 안 했어도 받을 수 있고, 대신 우편함 기한이 짧아요. 저도 아직 본격적으로 플레이하기 전이라, 오늘 올라온 공식 공지에 적힌 숫자만 모아서 정리했어요. 첫날 뭘 먼",
-    "url": "https://blog.naver.com/abb7664/224493877645?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-26T15:51:58.000Z",
-    "detectedAt": "2026-11-26T16:55:46.014Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "9f243c99ab1eceba",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT 스페이스 사용법 총정리, 무료는 안 되고 한국에서는 쓸 수 있을까?",
-    "summary": "챗GPT로 자료를 정리하다 보면, 대화 창만으로는 문서를 다루기 어려울 때가 있습니다. 그런데 2026년 11월 20일, OpenAI가 챗GPT 스페이스를 만 18세 이상 Plus 사용자에게 전 세계적으로 순차 제공하기 시작했습니다. 이 글은 공식 릴리스 노트와 도움말을 기준으로 기능을 정리했습니다. 무료 계정에서도 가능",
-    "url": "https://blog.naver.com/ty_free/224491635042?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-25T06:59:28.000Z",
-    "detectedAt": "2026-11-25T08:37:06.669Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
-    "id": "4dea372db77e8da5",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“쿠폰 코드 찾다가 마감 놓친다?” 템빨 오버기어드 사전등록 오늘 23시 59분 종료! 0시 출시 전 보상·쿠폰 총정리",
-    "summary": "넥슨 신작 MMORPG 템빨: 오버기어드가 오늘 밤 자정, 그러니까 26일 0시에 문을 엽니다. 근데 오픈 1분 전인 오늘 밤 11시 59분에 사전등록이랑 SNS 보상이 같이 끝나요. 다들 '쿠폰 코드'부터 찾는데, 정작 놓치기 쉬운 건 이쪽입니다. 저도 아직 플레이 전이라, 이 글은 공식 공지와 공식 이미지에 적힌 숫자",
-    "url": "https://blog.naver.com/abb7664/224491557445?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-25T06:12:10.000Z",
-    "detectedAt": "2026-11-25T08:37:07.896Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "b15bb216e918de1e",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "글만 썼는데 게임 속으로 들어간다? 구글 Genie 4 공개, 무료 사용 가능할까",
-    "summary": "AI에게 숲속 마을을 그려 달라고 요청하면 멋진 그림을 만들어 줍니다. 그런데 그 그림 속으로 직접 들어가 돌아다닐 수 있다면 어떨까요? 2026년 11월 18일, 구글이 Project Genie의 새로운 업데이트와 Genie 4를 공개했습니다. 글로 가상 세계를 만들고, 그 안을 탐험하면서 날씨나 등장인물을 바꾸는 기술",
-    "url": "https://blog.naver.com/ty_free/224483701096?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-19T09:06:06.000Z",
-    "detectedAt": "2026-11-19T11:42:12.151Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
     }
   },
   {

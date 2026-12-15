@@ -1,5 +1,24 @@
 [
   {
+    "id": "a6c3873803cd7d7c",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "AI 릴스 만들기, 무음 샘플에 나레이션·자막 붙여 28.9초로 만든 실험 기록",
+    "summary": "2026년 12월 15일, 소리 없는 12초 샘플을 나레이션·BGM·자막이 있는 28.9초 세로 릴스로 바꿔 쓰레드와 인스타그램 @seoi_finds에 올렸습니다. 조회수 같은 결과는 아직 확인 전이라, 이 글은 성과 자랑이 아니라 과정 기록입니다. 근거는 제가 직접 만든 영상 파일 두 개와 실제 게시 기록입니다. ■ 목",
+    "url": "https://blog.naver.com/ty_free/224517169823?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-15T07:04:13.000Z",
+    "detectedAt": "2026-12-15T15:26:24.833Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "89f7835f1d386c4b",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -49,25 +68,6 @@
     "url": "https://blog.naver.com/ty_free/224500514956?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-01T16:01:43.000Z",
     "detectedAt": "2026-12-02T02:35:04.981Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
-    "id": "b15bb216e918de1e",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "글만 썼는데 게임 속으로 들어간다? 구글 Genie 4 공개, 무료 사용 가능할까",
-    "summary": "AI에게 숲속 마을을 그려 달라고 요청하면 멋진 그림을 만들어 줍니다. 그런데 그 그림 속으로 직접 들어가 돌아다닐 수 있다면 어떨까요? 2026년 11월 18일, 구글이 Project Genie의 새로운 업데이트와 Genie 4를 공개했습니다. 글로 가상 세계를 만들고, 그 안을 탐험하면서 날씨나 등장인물을 바꾸는 기술",
-    "url": "https://blog.naver.com/ty_free/224483701096?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-19T09:06:06.000Z",
-    "detectedAt": "2026-11-19T11:42:12.151Z",
     "manual": false,
     "editorial": {
       "decision": "include",

@@ -1,5 +1,62 @@
 [
   {
+    "id": "8c12229ecbfe6556",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "크리스마스 선물 아직 못 골랐으면, 나라면 담요부터 볼 것 같아",
+    "summary": "*이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 솔직히 말하면 선물 고르는 게 제일 어렵지 않아? 비싼 걸 사자니 부담되고, 싼 걸 사자니 성의 없어 보일까 봐 걱정되고. 특히 크리스마스처럼 날짜가 정해진 선물은 더 그래. 시간은 없는데 실패는 하기 싫잖아. 나라면 이럴 때 \"매일",
+    "url": "https://blog.naver.com/ty_free/224518939629?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-16T06:15:53.000Z",
+    "detectedAt": "2026-12-16T08:35:57.748Z",
+    "manual": false,
+    "editorial": {
+      "decision": "review",
+      "reason": "source-default:review",
+      "score": 30
+    }
+  },
+  {
+    "id": "bb316a47f9bc7ba6",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "무음 구간 자동 컷, 설정 두 가지로 15.2초 영상을 잘라본 실험",
+    "summary": "무음 구간 자동 컷 실험 대표 이미지입니다. 원본 15.2초를 설정 두 가지로 잘라 비교했습니다. 2026년 12월 15일, 말 사이 무음 구간을 자동으로 잘라내는 편집을 직접 실험했습니다. 무음을 일부러 넣은 15.2초 테스트 영상을 만들어 기본 설정과 공격적인 설정으로 각각 잘랐고, 결과는 12.2초와 10.9초였습니",
+    "url": "https://blog.naver.com/ty_free/224518881299?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-16T05:36:40.000Z",
+    "detectedAt": "2026-12-16T08:35:57.748Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "1e76a3f865385d39",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "검은사막 각성 에이전트 출시, 사신의 인장 이벤트는 1월 13일 점검 전까지",
+    "summary": "검은사막 각성 에이전트가 2026년 12월 16일(수) 정기점검 후 출시됐습니다. (이미지 출처: 검은사막 공식 홈페이지) 검은사막 각성 에이전트가 2026년 12월 16일(수) 정기점검 후 한국 서버에 출시됐습니다. 함께 열린 사신의 인장 이벤트는 2027년 1월 13일(수) 정기점검 전까지 진행됩니다. 기준일: 202",
+    "url": "https://blog.naver.com/abb7664/224518873814?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-16T05:31:24.000Z",
+    "detectedAt": "2026-12-16T08:35:58.966Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "da09fb7647774693",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -396,63 +453,6 @@
       "decision": "exclude",
       "reason": "source-default:exclude",
       "score": 0
-    }
-  },
-  {
-    "id": "9b44d73f7c88da9f",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“21년 만에 4:3 졸업?” 서든어택 16:9 해상도 패치 전후 비교, 시야거리·감도·이벤트 총정리",
-    "summary": "서든어택이 드디어 16:9 해상도를 정식으로 지원하기 시작했어요. 11월 27일 '태디의 개선 패치 7탄'으로 최대 QHD까지 열렸죠. 2005년 서비스 시작 이후 21년 만의 화면비 변화예요. 근데 막상 바꿔 보면 화면이 넓어진 대신, 에임이 작아 보이고 감도가 어색하다는 말이 꽤 나와요. 저는 직접 캡처 대신 넥슨 공",
-    "url": "https://blog.naver.com/abb7664/224496133622?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-28T10:10:25.000Z",
-    "detectedAt": "2026-11-28T17:34:01.848Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "fed1d158b36f8839",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT 대화도 AI 학습에 쓰인다? 기록은 남기고 학습만 끄는 법, 임시 채팅·메모리 총정리 (무료 OK)",
-    "summary": "챗GPT에 업무 내용이나 개인적인 고민까지 털어놓는 분들이 많습니다. 그런데 개인 계정은 대화가 모델 학습에 쓰이는 설정이, 기본으로 켜져 있습니다. 이 글은 협찬 없이 OpenAI 공식 도움말을 바탕으로, 2026년 11월 28일 기준으로 정리했습니다. 그렇다면 기록은 그대로 두고 학습만 끌 수 있을까요? 1. 챗GPT",
-    "url": "https://blog.naver.com/ty_free/224496131547?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-28T10:07:37.000Z",
-    "detectedAt": "2026-11-28T17:34:00.901Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
-    "id": "77f08c447149154e",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "제미나이 대화, AI 학습에 쓰인다? 기록은 남기고 학습만 끄는 법 총정리 (무료 계정 OK)",
-    "summary": "제미나이에 업무 메모, 사진, 파일까지 자주 올리고 계신가요? 그동안은 대화 기록을 남기려면, AI 학습에 쓰이는 것도 같이 감수해야 했습니다. 그런데 11월 16일 구글이 이 설정을 둘로 나눈다고 발표했고, 11월 24일부터 웹에서 본격적으로 적용되기 시작했습니다. 이 글은 협찬 없이 구글 공식 블로그와 고객센터 내용을",
-    "url": "https://blog.naver.com/ty_free/224493879060?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-26T15:54:16.000Z",
-    "detectedAt": "2026-11-26T16:55:44.693Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
     }
   },
   {

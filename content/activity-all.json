@@ -1,5 +1,43 @@
 [
   {
+    "id": "733818a427228996",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "이미지 용량 줄이기, 품질 설정별로 725KB를 어디까지 줄일 수 있나 실험",
+    "summary": "이미지 용량 줄이기 실험 대표 이미지입니다. 725KB 원본을 품질 설정별로 줄여 비교했습니다. 2026년 12월 17일, 블로그에 올릴 이미지 용량을 품질 설정별로 줄여보는 실험을 했습니다. 1080x1920 PNG 원본 725KB를 JPEG 품질 95부터 30까지 바꿔 저장했고, 품질 85에서 150KB까지 줄었습니다",
+    "url": "https://blog.naver.com/ty_free/224520232982?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-17T05:15:11.000Z",
+    "detectedAt": "2026-12-17T09:53:48.584Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "e565c8f545518137",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "마비노기 모바일 시즌3 용의 피 오픈, 점검 보상은 12월 18일 23:59까지 받으세요",
+    "summary": "마비노기 모바일 시즌3 '용의 피'가 2026년 12월 17일(목) 점검 후 열렸습니다. 마비노기 모바일 시즌3 '용의 피'가 2026년 12월 17일(목) 오전 8시(KST) 점검 완료와 함께 열렸습니다. 점검 보상은 2026년 12월 18일(금) 오후 11시 59분(KST)까지 받을 수 있습니다. 기준일: 2026년 ",
+    "url": "https://blog.naver.com/abb7664/224520224479?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-17T05:09:18.000Z",
+    "detectedAt": "2026-12-17T09:53:49.484Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "8c12229ecbfe6556",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "3a085669705a4a1e",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT 말하는 대로 바로 글자로? 실시간 받아쓰기(Live Dictation) 무료 사용법과 10분 제한 해제 총정리",
-    "summary": "긴 질문을 타자로 치다가 지쳐서, 마이크 버튼을 눌러본 적 있으실 겁니다. 그런데 예전 받아쓰기는 말을 다 끝내야 글자가 나왔고, 녹음도 10분까지만 가능했습니다. 이 글은 협찬 없이 OpenAI 공식 릴리스 노트와 도움말을 바탕으로, 2026년 11월 30일 기준으로 정리했습니다. 무료 계정도 되는지, 한국어는 잘 받아",
-    "url": "https://blog.naver.com/ty_free/224498597423?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-30T09:34:10.000Z",
-    "detectedAt": "2026-11-30T13:44:00.232Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
     "id": "fee089918e7d430d",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224498593339?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-11-30T09:30:46.000Z",
     "detectedAt": "2026-11-30T13:44:01.429Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "c91e2eeda356eb3e",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“캐릭터 뽑기 없다면서 호루라기는 뭐야?” 쁘띠플래닛 12월 4일 출시 총정리, 사전예약 마감·쿠폰·사양·과금",
-    "summary": "호요버스 신작 쁘띠플래닛이 이번 주 금요일, 12월 4일에 나와요. 원신 만든 회사의 첫 생활 시뮬이라 관심이 꽤 뜨겁더라고요. 그런데 출시 전에 놓치기 쉬운 게 두 가지 있어요. 하나는 내일 밤에 끝나는 사전 이벤트, 하나는 \"뽑기 없다\"는 말의 진짜 뜻이에요. 저는 아직 직접 플레이해 본 건 아니라서, 공식 안내 기준",
-    "url": "https://blog.naver.com/abb7664/224496995332?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-29T06:51:37.000Z",
-    "detectedAt": "2026-11-29T07:29:47.411Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

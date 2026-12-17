@@ -1,5 +1,24 @@
 [
   {
+    "id": "733818a427228996",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "이미지 용량 줄이기, 품질 설정별로 725KB를 어디까지 줄일 수 있나 실험",
+    "summary": "이미지 용량 줄이기 실험 대표 이미지입니다. 725KB 원본을 품질 설정별로 줄여 비교했습니다. 2026년 12월 17일, 블로그에 올릴 이미지 용량을 품질 설정별로 줄여보는 실험을 했습니다. 1080x1920 PNG 원본 725KB를 JPEG 품질 95부터 30까지 바꿔 저장했고, 품질 85에서 150KB까지 줄었습니다",
+    "url": "https://blog.naver.com/ty_free/224520232982?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-17T05:15:11.000Z",
+    "detectedAt": "2026-12-17T09:53:48.584Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "bb316a47f9bc7ba6",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

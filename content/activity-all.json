@@ -1,5 +1,43 @@
 [
   {
+    "id": "f9b83d8d57c45091",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "마비노기 모바일 점검 보상 수령 방법, 12월 18일 23:59 마감 전에 받으세요",
+    "summary": "마비노기 모바일 시즌3 점검 보상은 2026년 12월 18일(금) 오후 11시 59분(KST)까지 받을 수 있습니다. (이미지 출처: 넥슨 공식 홈페이지) 마비노기 모바일 시즌3 '용의 피' 정기점검 보상은 2026년 12월 18일(금) 오후 11시 59분(KST)까지 받을 수 있습니다. 기간 안에 접속해서 우편함 보상을",
+    "url": "https://blog.naver.com/abb7664/224521604996?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-18T05:04:58.000Z",
+    "detectedAt": "2026-12-18T05:26:02.003Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "26b88da6e8542de4",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #01] 프롬프트 3종 비교, 결과 차이 실측",
+    "summary": "AI 실험 첫 번째 대표 이미지입니다. 같은 과제를 프롬프트 세 가지로 시켜 결과를 비교했습니다. 2026년 12월 18일, 챗GPT에 블로그 제목 만들기를 프롬프트 세 가지로 시켜봤습니다. 막연하게 시키면 제목 20개와 되묻는 질문까지 돌아왔고, 조건을 명시하면 딱 5개만 나왔습니다. 근거는 제가 실제로 입력해 받은 응",
+    "url": "https://blog.naver.com/ty_free/224521601520?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-18T05:02:23.000Z",
+    "detectedAt": "2026-12-18T05:26:00.995Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "733818a427228996",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "c92b38833c86fa41",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "제미나이로 3초 움짤 직접 만든다? Gemini Omni 1.2 Flash GIF 만들기 무료 사용법, 한국 조건 총정리",
-    "summary": "카톡이나 메신저에서 딱 맞는 움짤을 찾다가, 결국 못 찾고 포기한 적 있으실 겁니다. 그런데 이제는 찾는 대신, 제미나이에게 말로 설명해서 직접 만들 수 있게 됐습니다. 이 글은 협찬 없이 구글 공식 도움말과 발표를 바탕으로, 2026년 12월 1일 기준으로 정리했습니다. 한국에서도 무료로 되는지, 어떻게 만드는지, 만든",
-    "url": "https://blog.naver.com/ty_free/224500514956?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-01T16:01:43.000Z",
-    "detectedAt": "2026-12-02T02:35:04.981Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
     "id": "73c6abd8c790f6d0",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224500513637?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-01T15:59:56.000Z",
     "detectedAt": "2026-12-02T02:35:06.298Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "fee089918e7d430d",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“세공 무료화면 이제 공짜?” 마비노기 겨울 업데이트 총정리, 12월 10일 세공 도구 판매 종료·쿠폰·사전 등록·G29",
-    "summary": "마비노기가 12월 10일 겨울 업데이트에서 세공 도구 유료 판매를 끝내요. 그래서 커뮤니티에선 벌써 \"세공 무료화\"라는 말이 돌고 있더라고요. 그런데 공지를 끝까지 읽어보면, 공짜라는 말만 믿기엔 걸리는 부분이 있어요. 특히 콘텐츠로 받는 세공 도구는 한 번 쓰면 그 장비가 영구 거래 불가가 돼요. 저도 아직 업데이트 전",
-    "url": "https://blog.naver.com/abb7664/224498593339?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-11-30T09:30:46.000Z",
-    "detectedAt": "2026-11-30T13:44:01.429Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

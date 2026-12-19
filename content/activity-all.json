@@ -1,5 +1,43 @@
 [
   {
+    "id": "bed642d56b5f66b7",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #02] 프롬프트 조건 빼기, 뭐가 달라지나",
+    "summary": "AI 실험 두 번째 대표 이미지입니다. 프롬프트 조건을 하나씩 빼면 결과가 어떻게 달라지는지 확인했습니다. 2026년 12월 19일, 챗GPT 프롬프트에서 조건을 하나씩 빼보는 실험을 했습니다. 숫자 조건을 빼면 숫자 포함 제목이 5개에서 1개로 줄었고, 길이 조건을 빼면 제목 평균 길이가 24.8자에서 37.8자로 늘었",
+    "url": "https://blog.naver.com/ty_free/224522860798?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-19T06:41:04.000Z",
+    "detectedAt": "2026-12-19T09:15:37.033Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "4e9f0dee41a5be08",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "실버 팰리스 쿠폰 코드·티어표·리세마라, 12월 22일 00:59 마감 코드부터 입력하세요",
+    "summary": "실버 팰리스 쿠폰 SILVERPALACE1214는 2026년 12월 22일(화) 오전 0시 59분(KST)까지 입력할 수 있습니다. (이미지 출처: Elementa 공식 아트) 실버 팰리스 쿠폰 중 가장 먼저 입력할 코드는 SILVERPALACE1214입니다. 리액터 크리스탈 1,600개, 즉 뽑기 10회 분량이 들어 있",
+    "url": "https://blog.naver.com/abb7664/224522858852?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-19T06:38:54.000Z",
+    "detectedAt": "2026-12-19T09:15:38.043Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "f9b83d8d57c45091",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "46506de532c41674",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "애플워치에 말하면 Claude가 대답할까? Claude for Apple Watch(watchOS 26) 무료 사용법, 한국 사용 가능 여부 총정리",
-    "summary": "운전 중이거나 장을 보다가, 휴대폰을 꺼내기 애매해서 질문을 미룬 적 있으실 겁니다. 그런데 이제는 휴대폰 대신, 손목에 찬 애플워치에 대고 Claude와 말로 대화할 수 있게 됐습니다. 이 글은 협찬 없이 Anthropic 공식 도움말과 릴리스 노트를 바탕으로, 2026년 12월 2일 기준으로 정리했습니다. 무료로 되는",
-    "url": "https://blog.naver.com/ty_free/224501369940?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-02T07:00:18.000Z",
-    "detectedAt": "2026-12-03T02:21:19.073Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "source-default:review",
-      "score": 30
-    }
-  },
-  {
     "id": "6f551347ce52913a",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224501367154?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-02T06:58:23.000Z",
     "detectedAt": "2026-12-03T02:21:20.346Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "73c6abd8c790f6d0",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“GTA6 PC 권장사양표, 믿어도 될까?” GTA6 PC 출시·디스크·가격·리모트 플레이 공략, 1.003 패치까지 공식 기준 총정리",
-    "summary": "GTA6가 나온 지 2주 가까이 됐는데, 검색창엔 아직도 \"gta6 pc\"가 자동완성 위쪽에 떠요. 커뮤니티엔 GTA6 PC 권장사양이라는 표도 여기저기 돌고 있고요. 그런데 락스타 공식 안내를 보면, 그 표를 믿고 그래픽카드부터 바꾸면 곤란해요. 패키지를 샀는데 디스크가 없다는 것도, 은근히 모르는 분이 많더라고요. 저",
-    "url": "https://blog.naver.com/abb7664/224500513637?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-01T15:59:56.000Z",
-    "detectedAt": "2026-12-02T02:35:06.298Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

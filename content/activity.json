@@ -1,5 +1,24 @@
 [
   {
+    "id": "bed642d56b5f66b7",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #02] 프롬프트 조건 빼기, 뭐가 달라지나",
+    "summary": "AI 실험 두 번째 대표 이미지입니다. 프롬프트 조건을 하나씩 빼면 결과가 어떻게 달라지는지 확인했습니다. 2026년 12월 19일, 챗GPT 프롬프트에서 조건을 하나씩 빼보는 실험을 했습니다. 숫자 조건을 빼면 숫자 포함 제목이 5개에서 1개로 줄었고, 길이 조건을 빼면 제목 평균 길이가 24.8자에서 37.8자로 늘었",
+    "url": "https://blog.naver.com/ty_free/224522860798?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-19T06:41:04.000Z",
+    "detectedAt": "2026-12-19T09:15:37.033Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "26b88da6e8542de4",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

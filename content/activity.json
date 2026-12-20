@@ -1,5 +1,24 @@
 [
   {
+    "id": "0f1299ebb22fe617",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #03] 프롬프트 예시 vs 조건, 뭐가 낫나",
+    "summary": "AI 실험 세 번째 대표 이미지입니다. 프롬프트에 예시를 주는 방식과 조건만 주는 방식을 맞붙였습니다. 2026년 12월 20일, 챗GPT에 블로그 제목 만들기를 세 가지 방식으로 시켜봤습니다. 예시만 주면 실험 기록 같은 결은 따라오지만 제목이 길어졌고, 조건만 주면 형식은 완벽한데 결이 없었습니다. 근거는 제가 실제로",
+    "url": "https://blog.naver.com/ty_free/224524058588?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-20T09:03:24.000Z",
+    "detectedAt": "2026-12-20T12:20:09.376Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "bed642d56b5f66b7",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

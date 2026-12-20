@@ -1,5 +1,43 @@
 [
   {
+    "id": "727570ee04e2ad2d",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "마비노기 모바일 크라테야 레이드 입장 조건, 12월 21일 06:00 오픈 전 전투력 체크",
+    "summary": "신규 레이드 크라테야는 2026년 12월 21일(월) 오전 6시(KST)부터 입장할 수 있습니다. (이미지 출처: 넥슨 공식 홈페이지) 마비노기 모바일 신규 레이드 크라테야는 2026년 12월 21일(월) 오전 6시(KST)부터 입장할 수 있습니다. 입문 난이도 필요 전투력은 85,500, 어려움은 112,000입니다. ",
+    "url": "https://blog.naver.com/abb7664/224524060417?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-20T09:05:30.000Z",
+    "detectedAt": "2026-12-20T12:20:10.679Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "0f1299ebb22fe617",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #03] 프롬프트 예시 vs 조건, 뭐가 낫나",
+    "summary": "AI 실험 세 번째 대표 이미지입니다. 프롬프트에 예시를 주는 방식과 조건만 주는 방식을 맞붙였습니다. 2026년 12월 20일, 챗GPT에 블로그 제목 만들기를 세 가지 방식으로 시켜봤습니다. 예시만 주면 실험 기록 같은 결은 따라오지만 제목이 길어졌고, 조건만 주면 형식은 완벽한데 결이 없었습니다. 근거는 제가 실제로",
+    "url": "https://blog.naver.com/ty_free/224524058588?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-20T09:03:24.000Z",
+    "detectedAt": "2026-12-20T12:20:09.376Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "bed642d56b5f66b7",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "9a405f225bd74a79",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "챗GPT가 무신사·올리브영 장바구니까지? 챗GPT 닷(dot) 플러스 확대, 한국 8개 앱 연동 사용법 총정리 (무료는 X)",
-    "summary": "챗GPT에게 일을 맡겨도, 대화창을 닫으면 거기서 멈추는 게 보통이었습니다. 오픈AI가 2026년 12월 2일, 대화가 끝나도 일을 이어가는 비서 dot(닷)을 Plus 요금제까지 넓혔습니다. 다음 날인 12월 3일에는, 무신사·올리브영 등 국내 8개 서비스와의 연동도 발표됐습니다. 다만 무료 계정은 이번 확대 대상이 아",
-    "url": "https://blog.naver.com/ty_free/224504377130?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-04T11:14:34.000Z",
-    "detectedAt": "2026-12-04T14:53:22.403Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
     "id": "d1ce83dd895abe62",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224504374497?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-04T11:11:48.000Z",
     "detectedAt": "2026-12-04T14:53:23.588Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "6f551347ce52913a",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“이거 넥슨 게임 맞아?” 일랜시아 모바일 출시 총정리, 사전예약 보상 4종·쿠폰·PC 런처·스팀판 차이·과금 공략",
-    "summary": "어제(12월 1일) 오전 11시, 일랜시아 모바일이 정식 출시됐어요. 네이버 자동완성에도 서버, 직업, pc 같은 검색어가 줄줄이 떠 있더라고요. 그런데 공식 홈페이지 맨 아래를 보면, 넥슨 IP를 활용한 2차 창작물이라고 적혀 있어요. 저는 직접 플레이 화면을 캡처한 건 아니고, 공식 홈페이지, 앱 장터, 게임듀오 보도",
-    "url": "https://blog.naver.com/abb7664/224501367154?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-02T06:58:23.000Z",
-    "detectedAt": "2026-12-03T02:21:20.346Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

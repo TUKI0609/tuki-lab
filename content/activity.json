@@ -1,5 +1,24 @@
 [
   {
+    "id": "5978828755a57af9",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #04] 같은 프롬프트 3번, 결과 얼마나 달라지나",
+    "summary": "AI 실험 네 번째 대표 이미지입니다. 같은 프롬프트를 세 번 반복하면 결과가 얼마나 달라지는지 확인했습니다. 2026년 12월 21일, 챗GPT에 같은 프롬프트를 새 대화에서 세 번 입력해봤습니다. 형식은 제목 15개 전부 그대로 지켜졌지만, 똑같은 제목은 하나도 없었습니다. 근거는 제가 실제로 입력해 받은 응답 세 가",
+    "url": "https://blog.naver.com/ty_free/224525179948?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-21T06:33:20.000Z",
+    "detectedAt": "2026-12-21T10:38:17.155Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "0f1299ebb22fe617",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

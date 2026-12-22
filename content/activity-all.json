@@ -1,5 +1,43 @@
 [
   {
+    "id": "ec67c9a73e854617",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "로스트아크 사전등록 방법, 신들의 전쟁은 12월 23일 점검 전 마감입니다",
+    "summary": "로스트아크 겨울 대규모 업데이트 신들의 전쟁 사전등록은 2026년 12월 23일(수) 정기점검 전까지입니다. (이미지 출처: 스마일게이트) 로스트아크 신들의 전쟁 사전등록은 2026년 12월 23일(수) 정기점검 전까지 공식 홈페이지에서 참여할 수 있습니다. 신청을 완료한 모든 이용자에게 하찮은 모코콩 펫 선택 상자, 완",
+    "url": "https://blog.naver.com/abb7664/224526620342?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-22T06:43:49.000Z",
+    "detectedAt": "2026-12-22T10:16:44.569Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "47e5b7d549a33fda",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #05] AI 요약 프롬프트, 형식 지켜지나 실측",
+    "summary": "AI 실험 다섯 번째 대표 이미지입니다. 제목이 아닌 요약 과제에서도 형식이 지켜지는지 확인했습니다. 2026년 12월 22일, 챗GPT에 글 요약을 세 가지 방식으로 시켜봤습니다. 막연하게 시키면 요약이 원문보다 길어졌고, 50자 제한은 74자로 초과했습니다. 근거는 제가 실제로 입력해 받은 응답 세 가지입니다. ■ 실",
+    "url": "https://blog.naver.com/ty_free/224526593782?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-22T06:25:11.000Z",
+    "detectedAt": "2026-12-22T10:16:43.457Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "5978828755a57af9",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "430379ab1fa78b77",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "사진 속 물건 하나만 콕 집어 고친다? 나노 바나나 3 사용법 총정리, 무료 4장·투명 배경·한국 사용 조건",
-    "summary": "AI로 이미지를 만들다 보면 이런 순간이 꼭 옵니다. 컵 색깔 하나만 바꾸고 싶었는데, 다시 뽑으니 배경과 사람까지 전부 달라져 있습니다. 12월 8일, 구글이 이 문제를 겨냥한 나노 바나나 3를 공개했습니다. 다만 기능마다 쓸 수 있는 곳과 요금제가 조금씩 다릅니다. 이 글은 구글 공식 블로그 발표 기준으로 정리했고, ",
-    "url": "https://blog.naver.com/ty_free/224510504435?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-09T14:46:45.000Z",
-    "detectedAt": "2026-12-10T03:04:31.086Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
     "id": "74f8e7f31aef6498",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224510501358?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-09T14:43:24.000Z",
     "detectedAt": "2026-12-10T03:04:32.104Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "331ce30fd515d068",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“쇼케이스 끝나면 바로 업데이트?” 12월 둘째 주 게임 업데이트 총정리, 로아 신들의 전쟁·메이플 셀렉션·마비노기 모바일 시즌3·롤 26.24 일정",
-    "summary": "이번 주는 겨울 쇼케이스가 줄줄이 열리는 주예요. 로스트아크, 메이플스토리, 마비노기 모바일이 한꺼번에 움직여요. 그런데 첫 마감은 쇼케이스가 아니라 오늘 밤 23시 59분이에요. 쇼케이스 날과 업데이트 날을 같은 날로 아는 분도 많고요. 저는 현장에 가는 게 아니라, 공식 공지와 이벤트 페이지를 기준으로 정리했어요. 공",
-    "url": "https://blog.naver.com/abb7664/224507674932?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-07T11:45:56.000Z",
-    "detectedAt": "2026-12-07T22:53:39.680Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "47e5b7d549a33fda",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "[AI 실험 #05] AI 요약 프롬프트, 형식 지켜지나 실측",
+    "summary": "AI 실험 다섯 번째 대표 이미지입니다. 제목이 아닌 요약 과제에서도 형식이 지켜지는지 확인했습니다. 2026년 12월 22일, 챗GPT에 글 요약을 세 가지 방식으로 시켜봤습니다. 막연하게 시키면 요약이 원문보다 길어졌고, 50자 제한은 74자로 초과했습니다. 근거는 제가 실제로 입력해 받은 응답 세 가지입니다. ■ 실",
+    "url": "https://blog.naver.com/ty_free/224526593782?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-22T06:25:11.000Z",
+    "detectedAt": "2026-12-22T10:16:43.457Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "5978828755a57af9",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -144,25 +163,6 @@
     "url": "https://blog.naver.com/ty_free/224511892597?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-10T17:51:14.000Z",
     "detectedAt": "2026-12-10T18:15:07.538Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
-    "id": "430379ab1fa78b77",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "사진 속 물건 하나만 콕 집어 고친다? 나노 바나나 3 사용법 총정리, 무료 4장·투명 배경·한국 사용 조건",
-    "summary": "AI로 이미지를 만들다 보면 이런 순간이 꼭 옵니다. 컵 색깔 하나만 바꾸고 싶었는데, 다시 뽑으니 배경과 사람까지 전부 달라져 있습니다. 12월 8일, 구글이 이 문제를 겨냥한 나노 바나나 3를 공개했습니다. 다만 기능마다 쓸 수 있는 곳과 요금제가 조금씩 다릅니다. 이 글은 구글 공식 블로그 발표 기준으로 정리했고, ",
-    "url": "https://blog.naver.com/ty_free/224510504435?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-09T14:46:45.000Z",
-    "detectedAt": "2026-12-10T03:04:31.086Z",
     "manual": false,
     "editorial": {
       "decision": "include",

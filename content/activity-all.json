@@ -1,5 +1,43 @@
 [
   {
+    "id": "072a6d034838e004",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "챗GPT 요약 프롬프트 모음, 복사해서 바로 쓰기",
+    "summary": "챗GPT 요약 프롬프트 모음 대표 이미지입니다. 3문장, 핵심 3줄, 한 문장 프롬프트를 실제로 돌려보고 정리했습니다. 챗GPT로 글을 요약할 때 막연히 요약해달라고 하면 원문보다 길어지는 경우도 있습니다. 2026년 12월 24일, 복사해서 바로 쓸 수 있는 요약 프롬프트 3종을 실제로 실행해 결과를 확인했습니다. ■ ",
+    "url": "https://blog.naver.com/ty_free/224529395614?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-24T06:22:06.000Z",
+    "detectedAt": "2026-12-24T10:25:47.163Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "3c1241b7d50ab023",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "붕괴 스타레일 점검 보상 수령 방법, 성옥 600개 우편 마감은 1월 23일 00:59",
+    "summary": "붕괴 스타레일 4.8 버전 점검 보상과 문제수정 보상은 성옥 총 600개입니다. (이미지 출처: HoYoverse 공식 영상) 붕괴 스타레일 4.8 버전 「필름에서 온 여행객」 점검 보상과 문제수정 보상을 합치면 성옥 600개입니다. 문제수정 보상 우편은 2027년 1월 23일(토) 오전 0시 59분(KST) 전에 접속해",
+    "url": "https://blog.naver.com/abb7664/224529388825?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-24T06:17:28.000Z",
+    "detectedAt": "2026-12-24T10:25:48.563Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "67a1d65a96f6591d",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "06d560ad94609753",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "AI가 지어낸 답 93% 줄었다? 제미나이 노트북 Gemini 4 업그레이드 사용법 총정리, 웹 검색 끄기는 무료 (한국 OK)",
-    "summary": "자료를 넣고 물어봤는데, AI가 그럴듯하게 지어낸 답을 줄 때가 있습니다. 제미나이 노트북도 그 점이 늘 불안한 부분이었습니다. 그런데 12월 9일 구글이 Gemini 4를 넣으면서, 지어낸 답이 93% 줄었다고 발표했습니다. 다만 이 숫자는 구글 자체 테스트 결과이고, 업그레이드 전부가 무료는 아닙니다. 그럼 무료 계정",
-    "url": "https://blog.naver.com/ty_free/224512691936?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-11T08:46:48.000Z",
-    "detectedAt": "2026-12-11T09:16:37.620Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "possible-maker-content",
-      "score": 50
-    }
-  },
-  {
     "id": "dd6112321f62912f",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224512689090?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-11T08:44:18.000Z",
     "detectedAt": "2026-12-11T09:16:38.605Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "6e079d0606046bae",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“무료 뽑기 100회, 첫날 다 받는다?” 실버 팰리스 12월 14일 출시 총정리, 사전 다운로드·쿠폰·천장·플랫폼·과금 공략",
-    "summary": "실버 팰리스가 드디어 12월 14일에 정식 출시돼요. 글로벌 사전예약만 3,000만 명을 넘겼다고 해요. 그런데 공지를 하나씩 보면 헷갈리는 부분이 꽤 있어요. 무료 뽑기 100회가 첫날 한 번에 들어오는 것도 아니고, 마감 시간도 한국 시간으로 바꿔 봐야 해요. 저는 정식판을 아직 못 해 봤어요. 그래서 오늘은 공식 발",
-    "url": "https://blog.naver.com/abb7664/224511893514?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-10T17:54:17.000Z",
-    "detectedAt": "2026-12-10T18:15:09.002Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

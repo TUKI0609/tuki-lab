@@ -1,5 +1,24 @@
 [
   {
+    "id": "072a6d034838e004",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "챗GPT 요약 프롬프트 모음, 복사해서 바로 쓰기",
+    "summary": "챗GPT 요약 프롬프트 모음 대표 이미지입니다. 3문장, 핵심 3줄, 한 문장 프롬프트를 실제로 돌려보고 정리했습니다. 챗GPT로 글을 요약할 때 막연히 요약해달라고 하면 원문보다 길어지는 경우도 있습니다. 2026년 12월 24일, 복사해서 바로 쓸 수 있는 요약 프롬프트 3종을 실제로 실행해 결과를 확인했습니다. ■ ",
+    "url": "https://blog.naver.com/ty_free/224529395614?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-24T06:22:06.000Z",
+    "detectedAt": "2026-12-24T10:25:47.163Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "4853f0b6fe641e2d",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

@@ -1,5 +1,43 @@
 [
   {
+    "id": "7fd6bc97bff3e4cc",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "아이온2 쿠폰 코드 입력 방법, 2종 모두 2027년 3월 3일 점검 전 마감",
+    "summary": "아이온2 공용 쿠폰 2종은 모두 2027년 3월 3일(수) 정기점검 전까지 등록할 수 있습니다. (이미지 출처: AION2 공식 영상) 아이온2에서 지금 등록할 수 있는 공용 쿠폰은 2종입니다. 1주년 기념 축제 쿠폰 THANKYOUDAEVA와 2026 대한민국 게임대상 감사 쿠폰 THANKSFROMAION2이며, 둘 다",
+    "url": "https://blog.naver.com/abb7664/224530548393?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-25T07:31:39.000Z",
+    "detectedAt": "2026-12-25T10:36:39.544Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "31a56e67f106a6ff",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "블로그 제목 프롬프트 모음, 챗GPT로 바로 쓰기",
+    "summary": "블로그 제목 프롬프트 모음 대표 이미지입니다. 기본, 숫자 포함, 예시 포함 프롬프트를 실제로 돌려보고 정리했습니다. 블로그 제목을 챗GPT로 만들 때 막연히 시키면 후보는 나오지만 결이 제각각입니다. 2026년 12월 25일, 복사해서 바로 쓸 수 있는 제목 프롬프트 3종을 같은 주제로 실행해 결과를 확인했습니다. ■ ",
+    "url": "https://blog.naver.com/ty_free/224530544843?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-25T07:28:08.000Z",
+    "detectedAt": "2026-12-25T10:36:38.635Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "072a6d034838e004",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "a5f6db988d3cd437",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "아침마다 할 일을 먼저 챙겨준다? 제미나이 에이전트(Agent 탭) 무료 사용법 총정리, 한국 포함 4개국·전화 걸기는 아직 X",
-    "summary": "구글이 12월 14일, 제미나이 앱에 새 Agent 탭을 열었습니다. 메일·일정·웹 검색 심부름을 대화 하나에서 맡기는 기능입니다. 처음 공개된 나라는 미국, 캐나다, 호주, 그리고 한국 4개국입니다. 다만 전화 걸기와 구글 페이 결제는 한국에서 아직 안 됩니다. 이 글은 구글 공식 블로그 발표와 해외 IT 매체 보도를 ",
-    "url": "https://blog.naver.com/ty_free/224517095061?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-15T06:11:16.000Z",
-    "detectedAt": "2026-12-15T15:26:24.833Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "source-default:review",
-      "score": 30
-    }
-  },
-  {
     "id": "19e435b4bd541ab3",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224517091950?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-15T06:09:09.000Z",
     "detectedAt": "2026-12-15T15:26:25.995Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "dd6112321f62912f",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "“GTA6가 당연히 GOTY?” 더 게임 어워드 2026 총정리, 한국 시간·GOTY 후보 6개·투표 방식·쵸비·붉은사막 관전 공략",
-    "summary": "오늘 오전 9시 30분, 더 게임 어워드 2026이 시작됐어요. GTA6가 후보 9개로 제일 앞서 있어서 다들 GOTY는 정해졌다고 해요. 그런데 공식 규칙을 보면 생각보다 변수가 있어요. 팬 투표는 10%뿐이고, 나머지 90%는 심사단이 정해요. 저는 이 글을 시상식 도중에 쓰고 있어요. 그래서 최종 수상 결과는 [확인",
-    "url": "https://blog.naver.com/abb7664/224512689090?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-11T08:44:18.000Z",
-    "detectedAt": "2026-12-11T09:16:38.605Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

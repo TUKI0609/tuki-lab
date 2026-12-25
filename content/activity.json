@@ -1,5 +1,24 @@
 [
   {
+    "id": "31a56e67f106a6ff",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "블로그 제목 프롬프트 모음, 챗GPT로 바로 쓰기",
+    "summary": "블로그 제목 프롬프트 모음 대표 이미지입니다. 기본, 숫자 포함, 예시 포함 프롬프트를 실제로 돌려보고 정리했습니다. 블로그 제목을 챗GPT로 만들 때 막연히 시키면 후보는 나오지만 결이 제각각입니다. 2026년 12월 25일, 복사해서 바로 쓸 수 있는 제목 프롬프트 3종을 같은 주제로 실행해 결과를 확인했습니다. ■ ",
+    "url": "https://blog.naver.com/ty_free/224530544843?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-25T07:28:08.000Z",
+    "detectedAt": "2026-12-25T10:36:38.635Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "072a6d034838e004",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",

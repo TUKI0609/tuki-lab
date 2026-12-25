@@ -17,24 +17,5 @@
       "reason": "source-default:review",
       "score": 30
     }
-  },
-  {
-    "id": "a5f6db988d3cd437",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "아침마다 할 일을 먼저 챙겨준다? 제미나이 에이전트(Agent 탭) 무료 사용법 총정리, 한국 포함 4개국·전화 걸기는 아직 X",
-    "summary": "구글이 12월 14일, 제미나이 앱에 새 Agent 탭을 열었습니다. 메일·일정·웹 검색 심부름을 대화 하나에서 맡기는 기능입니다. 처음 공개된 나라는 미국, 캐나다, 호주, 그리고 한국 4개국입니다. 다만 전화 걸기와 구글 페이 결제는 한국에서 아직 안 됩니다. 이 글은 구글 공식 블로그 발표와 해외 IT 매체 보도를 ",
-    "url": "https://blog.naver.com/ty_free/224517095061?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-15T06:11:16.000Z",
-    "detectedAt": "2026-12-15T15:26:24.833Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "source-default:review",
-      "score": 30
-    }
   }
 ]

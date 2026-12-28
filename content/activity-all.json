@@ -1,5 +1,43 @@
 [
   {
+    "id": "e568369559c9f26a",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "로스트아크 신들의 전쟁 업데이트 총정리, 혼자서도 레이드 되는 이유",
+    "summary": "로스트아크 2부 신들의 전쟁은 2026년 12월 23일(수) 업데이트됐습니다. (이미지 출처: 로스트아크 공식 영상) 로스트아크 2부 신들의 전쟁이 2026년 12월 23일(수) 업데이트됐습니다. 신규 클래스 트레이서와 신규 대륙 세이크리아가 열렸고, NPC 동료와 함께 레이드에 들어가는 동료 시스템이 생겼습니다. 기준일",
+    "url": "https://blog.naver.com/abb7664/224533798582?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-28T04:52:36.000Z",
+    "detectedAt": "2026-12-28T11:34:03.131Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
+    "id": "b0813802005e37b3",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "챗GPT 프롬프트 총정리, 복사해 쓰는 12가지",
+    "summary": "챗GPT 프롬프트 총정리 대표 이미지입니다. 요약, 제목, 번역, 이메일 프롬프트를 한곳에 모았습니다. 챗GPT 프롬프트는 막연히 시키는 것보다 조건을 적을 때 결과가 안정적이었습니다. 2026년 12월 28일, 실제로 실행해 확인한 프롬프트 12가지를 용도별로 총정리했습니다. 실제 실행 화면 캡처입니다. 핵심 3줄 요약",
+    "url": "https://blog.naver.com/ty_free/224533794237?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-28T04:49:18.000Z",
+    "detectedAt": "2026-12-28T11:34:01.784Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "d23dc53ac896da57",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -399,25 +437,6 @@
     }
   },
   {
-    "id": "bb316a47f9bc7ba6",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "무음 구간 자동 컷, 설정 두 가지로 15.2초 영상을 잘라본 실험",
-    "summary": "무음 구간 자동 컷 실험 대표 이미지입니다. 원본 15.2초를 설정 두 가지로 잘라 비교했습니다. 2026년 12월 15일, 말 사이 무음 구간을 자동으로 잘라내는 편집을 직접 실험했습니다. 무음을 일부러 넣은 15.2초 테스트 영상을 만들어 기본 설정과 공격적인 설정으로 각각 잘랐고, 결과는 12.2초와 10.9초였습니",
-    "url": "https://blog.naver.com/ty_free/224518881299?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-16T05:36:40.000Z",
-    "detectedAt": "2026-12-16T08:35:57.748Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
     "id": "1e76a3f865385d39",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -429,25 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224518873814?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-16T05:31:24.000Z",
     "detectedAt": "2026-12-16T08:35:58.966Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "da09fb7647774693",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "마비노기 모바일 시즌3 사전등록, 12월 16일 23:59 마감 전에 두 곳 다 하세요",
-    "summary": "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 마감은 12월 16일 23:59 KST입니다. (이미지 출처: 넥슨·카카오게임 공식 페이지) 마비노기 모바일 시즌3 ‘용의 피’ 사전등록은 2026년 12월 16일(수) 오후 11시 59분(KST)에 마감됩니다. 공식 홈페이지와 카카오게임 두 곳에서 각각 신청해야 선물 상자와 ",
-    "url": "https://blog.naver.com/abb7664/224517183963?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-15T07:13:35.000Z",
-    "detectedAt": "2026-12-15T15:26:25.995Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

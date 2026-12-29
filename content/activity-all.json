@@ -1,5 +1,43 @@
 [
   {
+    "id": "84cfc0df4ad4acad",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "새해 인사말 프롬프트 모음, 연말에 바로 쓰는 3가지",
+    "summary": "새해 인사말 프롬프트 모음 대표 이미지입니다. 거래처, 동료, 팀 단체방용 인사말을 실제로 만들어봤습니다. 연말 인사말은 막상 쓰려면 톤이 제일 어렵습니다. 2026년 12월 29일, 챗GPT 새해 인사말 프롬프트 3종을 실제로 실행해 결과를 확인했습니다. 휴대폰으로 인사말을 보내는 장면을 담은 사진입니다. 짧은 인사말은",
+    "url": "https://blog.naver.com/ty_free/224535228357?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-29T04:10:51.000Z",
+    "detectedAt": "2026-12-29T07:10:33.305Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
+    "id": "ddb27c7be05ccf87",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "검은사막 사신의 인장 교환 추천, 발크스 +300부터 챙기세요",
+    "summary": "검은사막 사신의 인장 이벤트는 2027년 1월 13일(수) 정기점검 전까지입니다. (이미지 출처: 검은사막 공식 영상) 검은사막 사신의 인장 교환은 2027년 1월 13일(수) 정기점검 전까지 통합 재화 UI에서 할 수 있습니다. 인장이 모였다면 발크스의 조언(+300) 상자부터 보는 편이 좋습니다. 기준일: 2026년 ",
+    "url": "https://blog.naver.com/abb7664/224535221139?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-29T04:05:07.000Z",
+    "detectedAt": "2026-12-29T07:10:34.648Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "e568369559c9f26a",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -410,44 +448,6 @@
     "url": "https://blog.naver.com/abb7664/224520224479?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-17T05:09:18.000Z",
     "detectedAt": "2026-12-17T09:53:49.484Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "8c12229ecbfe6556",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "크리스마스 선물 아직 못 골랐으면, 나라면 담요부터 볼 것 같아",
-    "summary": "*이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 솔직히 말하면 선물 고르는 게 제일 어렵지 않아? 비싼 걸 사자니 부담되고, 싼 걸 사자니 성의 없어 보일까 봐 걱정되고. 특히 크리스마스처럼 날짜가 정해진 선물은 더 그래. 시간은 없는데 실패는 하기 싫잖아. 나라면 이럴 때 \"매일",
-    "url": "https://blog.naver.com/ty_free/224518939629?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-16T06:15:53.000Z",
-    "detectedAt": "2026-12-16T08:35:57.748Z",
-    "manual": false,
-    "editorial": {
-      "decision": "review",
-      "reason": "source-default:review",
-      "score": 30
-    }
-  },
-  {
-    "id": "1e76a3f865385d39",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "검은사막 각성 에이전트 출시, 사신의 인장 이벤트는 1월 13일 점검 전까지",
-    "summary": "검은사막 각성 에이전트가 2026년 12월 16일(수) 정기점검 후 출시됐습니다. (이미지 출처: 검은사막 공식 홈페이지) 검은사막 각성 에이전트가 2026년 12월 16일(수) 정기점검 후 한국 서버에 출시됐습니다. 함께 열린 사신의 인장 이벤트는 2027년 1월 13일(수) 정기점검 전까지 진행됩니다. 기준일: 202",
-    "url": "https://blog.naver.com/abb7664/224518873814?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-16T05:31:24.000Z",
-    "detectedAt": "2026-12-16T08:35:58.966Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",

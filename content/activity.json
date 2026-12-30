@@ -1,5 +1,24 @@
 [
   {
+    "id": "5889f008f3c21899",
+    "source": "naver-ai",
+    "sourceLabel": "Naver Blog · AI / 제작",
+    "kind": "POST",
+    "route": "BUILD",
+    "project": null,
+    "title": "새해 목표 프롬프트 모음, 작심삼일 막는 3가지",
+    "summary": "새해 목표 프롬프트 모음 대표 이미지입니다. 건강, 일, 돈 목표와 첫 행동까지 실제로 만들어봤습니다. 새해 목표는 거창하게 잡을수록 금방 포기하게 됩니다. 2026년 12월 30일, 챗GPT 새해 목표 프롬프트 3종을 실제로 실행해 결과를 확인했습니다. 노트에 목표를 적는 장면을 담은 사진입니다. 영역을 나눠 목표를 하",
+    "url": "https://blog.naver.com/ty_free/224536484819?fromRss=true&trackingCode=rss",
+    "publishedAt": "2026-12-30T02:44:44.000Z",
+    "detectedAt": "2026-12-30T06:32:37.085Z",
+    "manual": false,
+    "editorial": {
+      "decision": "include",
+      "reason": "maker-content",
+      "score": 80
+    }
+  },
+  {
     "id": "84cfc0df4ad4acad",
     "source": "naver-ai",
     "sourceLabel": "Naver Blog · AI / 제작",
@@ -201,25 +220,6 @@
     "url": "https://blog.naver.com/ty_free/224521601520?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-18T05:02:23.000Z",
     "detectedAt": "2026-12-18T05:26:00.995Z",
-    "manual": false,
-    "editorial": {
-      "decision": "include",
-      "reason": "maker-content",
-      "score": 80
-    }
-  },
-  {
-    "id": "733818a427228996",
-    "source": "naver-ai",
-    "sourceLabel": "Naver Blog · AI / 제작",
-    "kind": "POST",
-    "route": "BUILD",
-    "project": null,
-    "title": "이미지 용량 줄이기, 품질 설정별로 725KB를 어디까지 줄일 수 있나 실험",
-    "summary": "이미지 용량 줄이기 실험 대표 이미지입니다. 725KB 원본을 품질 설정별로 줄여 비교했습니다. 2026년 12월 17일, 블로그에 올릴 이미지 용량을 품질 설정별로 줄여보는 실험을 했습니다. 1080x1920 PNG 원본 725KB를 JPEG 품질 95부터 30까지 바꿔 저장했고, 품질 85에서 150KB까지 줄었습니다",
-    "url": "https://blog.naver.com/ty_free/224520232982?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-17T05:15:11.000Z",
-    "detectedAt": "2026-12-17T09:53:48.584Z",
     "manual": false,
     "editorial": {
       "decision": "include",

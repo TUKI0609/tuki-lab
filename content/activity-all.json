@@ -1,5 +1,24 @@
 [
   {
+    "id": "0781f711247457f2",
+    "source": "naver-game",
+    "sourceLabel": "Naver Blog · 게임",
+    "kind": "POST",
+    "route": "PLAY",
+    "project": null,
+    "title": "마비노기 모바일 쿠폰 입력 방법, 새해 쿠폰으로 환생석 받는 법",
+    "summary": "마비노기 모바일 2027 새해맞이 감사 쿠폰이 공개됐습니다. (이미지 출처: 마비노기 모바일 공식 영상) 마비노기 모바일 2027 새해맞이 감사 쿠폰 번호는 20HAPPYNEWYEAR27입니다. 선물은 캐릭터 우편함으로 지급됩니다. 기준일: 2027년 1월 2일, 공식 공지 기준입니다. ■ 쿠폰 표 (2027년 1월 2일",
+    "url": "https://blog.naver.com/abb7664/224540347802?fromRss=true&trackingCode=rss",
+    "publishedAt": "2027-01-02T03:41:31.000Z",
+    "detectedAt": "2027-01-02T06:21:26.883Z",
+    "manual": false,
+    "editorial": {
+      "decision": "exclude",
+      "reason": "source-default:exclude",
+      "score": 0
+    }
+  },
+  {
     "id": "553e49f2b6461c0f",
     "source": "naver-game",
     "sourceLabel": "Naver Blog · 게임",
@@ -410,25 +429,6 @@
     "url": "https://blog.naver.com/abb7664/224522858852?fromRss=true&trackingCode=rss",
     "publishedAt": "2026-12-19T06:38:54.000Z",
     "detectedAt": "2026-12-19T09:15:38.043Z",
-    "manual": false,
-    "editorial": {
-      "decision": "exclude",
-      "reason": "source-default:exclude",
-      "score": 0
-    }
-  },
-  {
-    "id": "f9b83d8d57c45091",
-    "source": "naver-game",
-    "sourceLabel": "Naver Blog · 게임",
-    "kind": "POST",
-    "route": "PLAY",
-    "project": null,
-    "title": "마비노기 모바일 점검 보상 수령 방법, 12월 18일 23:59 마감 전에 받으세요",
-    "summary": "마비노기 모바일 시즌3 점검 보상은 2026년 12월 18일(금) 오후 11시 59분(KST)까지 받을 수 있습니다. (이미지 출처: 넥슨 공식 홈페이지) 마비노기 모바일 시즌3 '용의 피' 정기점검 보상은 2026년 12월 18일(금) 오후 11시 59분(KST)까지 받을 수 있습니다. 기간 안에 접속해서 우편함 보상을",
-    "url": "https://blog.naver.com/abb7664/224521604996?fromRss=true&trackingCode=rss",
-    "publishedAt": "2026-12-18T05:04:58.000Z",
-    "detectedAt": "2026-12-18T05:26:02.003Z",
     "manual": false,
     "editorial": {
       "decision": "exclude",
